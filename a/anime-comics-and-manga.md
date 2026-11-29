@@ -97,4 +97,5 @@
 
 ### Websites
 
+* [manga downloader](https://mangadownloader.cat/)
 * [Mangakakalot](https://mangakakalot.com/)
