@@ -88,11 +88,6 @@
 * [For engineers who successfully made Senior/Staff: what evidence actually mattered in the promotion packet?](https://www.reddit.com/r/ExperiencedDevs/comments/1u3x58v/for_engineers_who_successfully_made_seniorstaff/)
 * [What's the career path to >£200k in London as a software engineer?](https://www.reddit.com/r/HENRYUK/comments/1ghh12y/whats_the_career_path_to_200k_in_london_as_a/)
 
-### Videos
-
-* [Rockstar Software Engineer Story: SW2 to Principal in 4 Years - How To Get Promoted FAST](https://www.youtube.com/watch?v=3_Ue0tweDkE)
-* [Speedrun Your Tech Promotion](https://www.youtube.com/watch?v=k65UW0gjsgU) - A Life Engineered
-
 ### Websites
 
 * [50 Ways to Get a Job](https://50waystogetajob.com/)
@@ -117,4 +112,12 @@
 
 * [CoWorking.Coffee](https://www.coworking.coffee/)
 * [Workmode](https://workmode.co/)
+
+### YouTube Channels
+
+* [A Life Engineered](https://www.youtube.com/@ALifeEngineered)
+  * [Speedrun Your Tech Promotion](https://www.youtube.com/watch?v=k65UW0gjsgU)
+  * [What I Learned From Being Around Amazon's Top 1%](https://www.youtube.com/watch?v=XL-Tge8a2eg)
+* [Rahul Pandey](https://www.youtube.com/@RahulPandeyrkp)
+  * [Rockstar Software Engineer Story: SW2 to Principal in 4 Years - How To Get Promoted FAST](https://www.youtube.com/watch?v=3_Ue0tweDkE)
 
