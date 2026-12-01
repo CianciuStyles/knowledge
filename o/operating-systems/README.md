@@ -14,6 +14,7 @@
 * [Operating System in 1,000 Lines](https://operating-system-in-1000-lines.vercel.app/en/) - Seiya Nuta
 * [Operating Systems: From 0 To 1](https://github.com/tuhdo/os01) - Tu Do
 * [Operating Systems: Internals and Design Principles](https://dpvipracollege.ac.in/wp-content/uploads/2023/01/Operating-Systems-Internals-and-Design-Principles-6th.pdf) - William Stallings
+* [The Design and Implementation of the FreeBSD Operating System](http://symbioid.com/pdf/Tech/The%20Design%20and%20Implementation%20of%20the%20FreeBSD%20Operating%20System%20\(2nd%20Edition\).pdf) - Marshall Kirk McKusick, George V. Neville-Neil, Robert N. M. Watson
 * [The intermezzOS Book](https://intermezzos.github.io/book/)
 * [The little book about OS development](https://littleosbook.github.io/) - Erik Helin, Adam Renberg
 * [Writing a Simple Operating System - from Scratch](https://www.cs.bham.ac.uk/~exr/lectures/opsys/10_11/lectures/os-dev.pdf) - Nick Blundell
