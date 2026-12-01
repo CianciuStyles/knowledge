@@ -9,6 +9,7 @@
 ### Books
 
 * [A Journey in Creating an Operating System Kernel](https://539kernel.com/) - Mohammed Q. Hussain
+* [Introduction to Operating Systems: Behind the Desktop](https://www.amazon.co.uk/Introduction-Operating-Systems-Behind-Desktop/dp/0333990129) - John English
 * [Modern Operating Systems](https://csc-knu.github.io/sys-prog/books/Andrew%20S.%20Tanenbaum%20-%20Modern%20Operating%20Systems.pdf) - Andrew S. Tanenbaum, Herbert Bos
 * [Operating System Design: The Xinu Approach](https://www.amazon.co.uk/Operating-System-Design-Approach-Second-ebook/dp/B00UVB2YA2) - Douglas Comer
 * [Operating System in 1,000 Lines](https://operating-system-in-1000-lines.vercel.app/en/) - Seiya Nuta
