@@ -168,6 +168,7 @@
 
 * [heavymachinegun](https://www.youtube.com/@heavymachinegun-h6b)
   * [Street Fighter EX Plus Alpha Soundtrack \~ City Pop](https://www.youtube.com/watch?v=xLwxnHcegN4)
+  * [Street Fighter Alpha / Zero 3 Soundtrack \~ City Pop](https://www.youtube.com/watch?v=Wj2URnPUZuw)
 * [iridium beats](https://www.youtube.com/@iridiumbeats)
   * [Final Fantasy VII \~ City Pop Soundtrack](https://www.youtube.com/watch?v=ZN3iJZ6wxPM)
   * [Final Fantasy VIII \~ City Pop / Jazz Fusion Soundtrack](https://www.youtube.com/watch?v=sXdQDV3CwgY)
