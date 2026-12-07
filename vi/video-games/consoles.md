@@ -191,6 +191,8 @@
 * [17 PS1 Games That Still Impress Over 25 Years Later #2](https://www.youtube.com/watch?v=SD87INnIv3U) - Renkai Gamer
 * [20 BEST Selling PS1 Games of All Time](https://www.youtube.com/watch?v=W7kzCDmle8U) - Cultured Vultures
 * [PS1 Tutorial: Install FreePSXBoot (TonyHax) using PS2 with FreeMCBoot for Backups/Regionfree](https://www.youtube.com/watch?v=BUH6l1nZmpY) - Wobbling Pixels
+* [The Awe-Inspiring World of PS1 CGI and FMV Cutscenes](https://www.youtube.com/watch?v=hBNW9sQABdk) - Gaming Broductions
+* [The Magical World of PS1 Pre-Rendered Backgrounds](https://www.youtube.com/watch?v=2O4bAfCc2Zo) - Gaming Broductions
 
 ## Sony PlayStation 2
 
