@@ -100,6 +100,7 @@
   * [La Storia Di Paolo Condò](https://www.youtube.com/watch?v=RrfVAaG-OqY)
   * [La Storia Di Riccardo Trevisani](https://www.youtube.com/watch?v=Knzzjz8WtAU)
   * [La Storia Di Sandro Piccinini](https://www.youtube.com/watch?v=ZkWT6aJeQPw)
+  * [SVILAR: “Ho pensato di aver SBAGLIATO STRADA. L'addio di DE ROSSI e LUKAKU…”](https://www.youtube.com/watch?v=fQ3-c2PuHKo)
 * [VHS ROMA](https://www.youtube.com/@vhsroma9861)
 
 ### YouTube Playlists
