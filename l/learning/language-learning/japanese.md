@@ -68,6 +68,7 @@
 
 ### Websites
 
+* [etoku](https://etoku.app/) - Learn to understand spoken Japanese
 * [JIVX](https://jivx.com/yt) - Practice Japanese from YouTube videos
 
 ### YouTube Channels
