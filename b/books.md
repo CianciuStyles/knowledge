@@ -161,6 +161,7 @@
 * [What was the last book you rated 5/5 stars?](https://www.reddit.com/r/books/comments/15fgu60/what_was_the_last_book_you_rated_55_stars/)
 * [What was your last up-til-2 am book?](https://www.reddit.com/r/books/comments/46n7bb/what_was_your_last_uptil2_am_book/)
 * [What was your most 'can't-put-down' book that you've ever read?](https://www.reddit.com/r/AskReddit/comments/94i67o/what_was_your_most_cantputdown_book_that_youve/)
+* [What’s a 10/10 book you’d recommend for men in their 30-40s?](https://www.reddit.com/r/AskReddit/comments/1yax480/whats_a_1010_book_youd_recommend_for_men_in_their/)
 * [What’s a book everyone should read at least once in their lives?](https://www.reddit.com/r/AskReddit/comments/nvl2dd/whats_a_book_everyone_should_read_at_least_once/)
 * [What’s a book that completely broke your brain—in a good way?](https://www.reddit.com/r/books/comments/1j9jyd5/whats_a_book_that_completely_broke_your_brainin_a/)
 * [What's the best book you've ever read?](https://www.reddit.com/r/AskReddit/comments/1p37pip/whats_the_best_book_youve_ever_read/) - [2](https://www.reddit.com/r/AskReddit/comments/1udrdma/whats_the_best_book_youve_ever_read/)
