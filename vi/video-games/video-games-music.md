@@ -179,6 +179,8 @@
   * [Crash Bandicoot | Deep House & Vaporwave OST](https://www.youtube.com/watch?v=8dWFKIG11OI)
 * [Phantasia Records](https://www.youtube.com/@PhantasiaRecords)
   * [Donkey Kong Country but it's Japanese Jazz Fusion](https://www.youtube.com/watch?v=N8iJQB_UEyE)
+* [Playstation Archives](https://www.youtube.com/@PlaystationArchivesRemix)
+  * [Ridge Racer Type 4 | Progressive House | Liquid DnB Mix](https://www.youtube.com/watch?v=rhv4f2vB1Qs)
 * [RETROSCAPE FM](https://www.youtube.com/@RETROSCAPEFM)
   * [Persona 5 OST | Guitar Chill Mix (1 Hour)](https://www.youtube.com/watch?v=KvwtdVvS3EA)
   * [R4: RIDGE RACER TYPE 4 (1998) OST | Guitar Chill Mix](https://www.youtube.com/watch?v=YTnob5wt3RA)
