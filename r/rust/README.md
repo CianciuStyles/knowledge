@@ -133,6 +133,7 @@ description: https://www.rust-lang.org/
   * [2024 State of Rust Survey Result](https://blog.rust-lang.org/2025/02/13/2024-State-Of-Rust-Survey-results.html)
   * [Rustlings](https://rustlings.rust-lang.org/)
 * [Rustfinity](https://www.rustfinity.com/)
+  * [Advent of Rust 2026](https://www.rustfinity.com/advent-of-rust)
 
 ### YouTube channels
 
