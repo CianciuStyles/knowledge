@@ -113,6 +113,7 @@
 * [Pint Prices](https://www.pint-prices.com/)
 * [r/London Food](https://www.google.com/maps/d/u/0/viewer?mid=1hvE-Owf4cRfPxofAtK-vMKASCWZpj-k\&ll=51.536716756666415%2C-0.1571249449310308\&z=11)
 * [Toilet Map](https://www.toiletmap.org.uk/)
+* [UK Food Spot](https://ukfoodspot.co.uk/) ([data](https://ukfoodspot.co.uk/data))
 * [World restaurants in London](https://www.google.com/maps/d/viewer?mid=1xBzcs9QcsCTMI4Gu3MMK8wgG0TY8Fc0\&ll=51.50258894399866%2C-0.09630980000000289\&z=10)
 
 ### Movies
