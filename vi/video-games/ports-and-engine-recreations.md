@@ -24,6 +24,7 @@
 * [List of unofficial ports](https://www.pcgamingwiki.com/wiki/List_of_unofficial_ports) - PCGamingWiki
 * [NativePort](https://nativeport.com.ao/) - Multiplatform games
 * [recomp.board](https://recomp.fyi/) - Who’s recompiling what.
+* [Recompa](https://recompa.app/) - Android launcher
 * [Recompendium](https://nio03.github.io/unricopie/en/)
 
 ### Engine Recreations & Source Ports
