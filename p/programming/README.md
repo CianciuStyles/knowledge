@@ -227,6 +227,7 @@
 * [Advent of Code](https://adventofcode.com/)
   * [450 Stars: A Categorization and Mega-Guide](https://www.reddit.com/r/adventofcode/comments/1gdw4cj/450_stars_a_categorization_and_megaguide/)
   * [@xavdid does Advent of Code](https://advent-of-code.xavd.id/)
+  * [Advent of Code 2026](https://github.com/norvig/pytudes/blob/main/ipynb/Advent-2026.ipynb) - Peter Norvig
   * [HyperNeutrino](https://www.youtube.com/@hyper-neutrino)
   * [What concepts are generally required to be able to solve all AoC tasks?](https://www.reddit.com/r/adventofcode/comments/1hgegw6/what_concepts_are_generally_required_to_be_able/)
 * [Codyssi](https://www.codyssi.com/)
