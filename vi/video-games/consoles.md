@@ -188,6 +188,7 @@
 
 ### YouTube Videos
 
+* [17 PS1 Games That Still Impress Over 25 Years Later #2](https://www.youtube.com/watch?v=SD87INnIv3U) - Renkai Gamer
 * [20 BEST Selling PS1 Games of All Time](https://www.youtube.com/watch?v=W7kzCDmle8U) - Cultured Vultures
 * [PS1 Tutorial: Install FreePSXBoot (TonyHax) using PS2 with FreeMCBoot for Backups/Regionfree](https://www.youtube.com/watch?v=BUH6l1nZmpY) - Wobbling Pixels
 
