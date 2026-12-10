@@ -280,7 +280,7 @@
   * [The best games of 2023, picked by the NPR staff](https://www.npr.org/2023/07/18/1187554727/best-new-video-games-xbox-ps5-nintendo-2023)
   * [The best games of 2024, picked by NPR's staff](https://www.npr.org/2024/07/16/g-s1-9554/best-games-2024-picked-by-npr-staff)
   * [The best games of 2025, picked by NPR's staff](https://www.npr.org/2025/12/03/nx-s1-5627036/best-games-2025-npr)
-  * [The best games of 2026 so far, picked by NPR's staff](https://www.npr.org/2026/07/21/nx-s1-5897567/best-games-2026-npr)
+  * [The best games of 2026, picked by NPR's staff](https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda)
 * [PC Gamer](https://www.pcgamer.com/uk/)
   * [The top 100 PC games](https://www.pcgamer.com/games/the-top-100-pc-games-2024/)
 * [Polygon](https://www.polygon.com/)
