@@ -70,6 +70,7 @@
 
 * [etoku](https://etoku.app/) - Learn to understand spoken Japanese
 * [JIVX](https://jivx.com/yt) - Practice Japanese from YouTube videos
+* [Kanly](https://p.migdal.pl/kanly/) - Learn kanji from their parts ([GitHub](https://github.com/stared/kanly))
 
 ### YouTube Channels
 
