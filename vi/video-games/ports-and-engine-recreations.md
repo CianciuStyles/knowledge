@@ -26,6 +26,7 @@
 * [recomp.board](https://recomp.fyi/) - Who’s recompiling what.
 * [Recompa](https://recompa.app/) - Android launcher
 * [Recompendium](https://nio03.github.io/unricopie/en/)
+* [RetroRecomp](https://retro-recomp.com/) - Static recompilation with online multiplayer ([GitHub](https://github.com/ArthurReboulSalze/RetroRecomp))
 
 ### Engine Recreations & Source Ports
 
