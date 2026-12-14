@@ -94,6 +94,7 @@
 ## Nintendo Switch
 
 * [Eden](https://eden-emulator.github.io/) - Nintendo Switch Emulator
+* [Peanuts Native](https://github.com/igawa6/peanuts-native) - Nintendo Switch games running natively on Android
 * [Sudachi](https://sudachiemu.com/home/) - Nintendo Switch Emulator for Android and PC
 * [switchroot](https://switchroot.org/) - Android and Linux for the Nintendo Switch
 
