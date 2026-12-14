@@ -25,6 +25,7 @@
   * [Parity](https://www.infinitepuzzles.com/game/parity)
   * [Sun and Moon](https://www.infinitepuzzles.com/game/tango)
 * [intotheabyss.net](http://www.intotheabyss.net/) - Solving Christopher Manson's MAZE and the Genre of the Immersive Puzzle
+* [nikoli](https://www.nikoli.co.jp/en/)
 * [Puzzle Lair](https://puzzlelair.com/) - Logic Puzzles, Set Fresh Every Morning
 * [Puzzleship](https://www.puzzleship.com/)
 * [Puzzlip](https://puzzlip.com)
