@@ -56,6 +56,7 @@
 ### Websites
 
 * [1001 Albums You Must Hear Before You Die](https://1001albumsgenerator.com/)
+* [Album Of The Year](https://www.albumoftheyear.org/)
 * [Bandcamp](https://bandcamp.com/)
 * [BestAlbums.xyz](https://bestalbums.xyz/) - The best albums of all time
 * [Chosic](https://www.chosic.com/) - Discover new music
