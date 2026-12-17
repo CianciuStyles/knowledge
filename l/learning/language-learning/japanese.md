@@ -12,6 +12,7 @@
 
 * [3 months of learning Japanese](https://skerritt.blog/3-months-of-learning-japanese/) - Autumn Skerritt
 * [Cure Dolly script in Markdown](https://kellenok.github.io/cure-script/)
+* [Hiragana and Katakana with picture mnemonics](https://p.migdal.pl/vibe-japanese/) ([GitHub](https://github.com/stared/vibe-japanese))
 * [IMABI](https://imabi.org/) - Guided Japanese Mastery
 * [Japanese Learning Hub](https://www.fluentin3months.com/learn/japanese-learning-hub/) - Fluent in 3 Months
 * [Japanese Like a Breeze (JLAB)](https://www.japanese-like-a-breeze.com/)
