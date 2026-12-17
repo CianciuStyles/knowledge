@@ -62,6 +62,7 @@
 * [OpenSC2K](https://github.com/nicholas-ochoa/OpenSC2K) - An Open Source remake of Sim City 2000 by Maxis
 * [OpenTomb](https://opentomb.github.io/) ([GitHub](https://github.com/opentomb/opentomb)) - a Cross-Platform reimplementation of classic Tomb Raider 1-5 engines
 * [Open Nectar](https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port) - Pikmin Native PC/Android Port
+* [Panzer Dragoon Trilogy](https://www.yabasanshiro.com/pds-recompile)
 * [PaperBoat](https://github.com/HarbourMasters/PaperBoat) - Paper Mario 64 port
 * [PortForge](https://github.com/zamiba/portforge-app) - A desktop application for managing and launching game ports
 * [Ports Launcher](https://github.com/Nyaldee/Ports-Launcher) - A lightweight library/installer for native "recomp" and source-port builds of console games, for Windows
