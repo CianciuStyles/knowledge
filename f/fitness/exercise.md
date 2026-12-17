@@ -12,6 +12,7 @@
 
 ### Apps
 
+* [openGym](https://github.com/DuarteSantos8/openGym)
 * [Strava](https://play.google.com/store/apps/details?id=com.strava) - Track walking / running with GPS
 
 ### Articles

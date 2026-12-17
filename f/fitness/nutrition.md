@@ -29,6 +29,7 @@
 * [FitBee](https://fitbee.app/) - Track your nutrition with ease
 * [Journable](https://www.journable.com/) - Simplest Calorie Counter
 * [MyFitnessPal](https://www.myfitnesspal.com/)
+* [openNutrition](https://github.com/DuarteSantos8/openNutrition)
 
 ### Articles
 
