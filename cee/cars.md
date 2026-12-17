@@ -4,6 +4,10 @@
 
 ## Resources
 
+Articles
+
+* [The Complete Guide to What Every Man Should Keep in His Car](https://www.artofmanliness.com/skills/cars/complete-guide-every-man-keep-car/) - The Art of Manliness
+
 ### Reddit thread
 
 * [Things every man (person) should have in their car](https://i.imgur.com/FUQBwoQ.jpg)
