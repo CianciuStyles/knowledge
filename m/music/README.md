@@ -49,8 +49,10 @@
 * ​[What's your favorite song, that has no vocals?](https://www.reddit.com/r/AskReddit/comments/4zzpuu/whats_your_favorite_song_that_has_no_vocals/)​
 * ​[What's your favorite song that 90% of us haven't heard before?](https://www.reddit.com/r/AskReddit/comments/23587v/whats_your_favorite_song_that_90_of_us_havent/)
 * [Which 90s banger still gives you nostalgia overload?​](https://www.reddit.com/r/AskReddit/comments/1ne6m3z/which_90s_banger_still_gives_you_nostalgia/)
+* [Which album is a 10/10 banger from the very start to finish?](https://www.reddit.com/r/AskReddit/comments/1xmrn20/which_album_is_a_1010_banger_from_the_very_start/)
 * ​[Which albums do you consider to have no bad songs?](https://www.reddit.com/r/AskReddit/comments/1xwf13/which_albums_do_you_consider_to_have_no_bad_songs/)
-* [Which band had the best live show you’ve seen?](https://www.reddit.com/r/AskReddit/comments/1fyteuz/which_band_had_the_best_live_show_youve_seen/)​
+* [Which band had the best live show you’ve seen?](https://www.reddit.com/r/AskReddit/comments/1fyteuz/which_band_had_the_best_live_show_youve_seen/)
+* [Which song is a 10/10 masterpiece that absolutely nobody has ever heard of?](https://www.reddit.com/r/AskReddit/comments/1xmrdyf/which_song_is_a_1010_masterpiece_that_absolutely/)​
 * ​[Which song is in your opinion 100% perfect?](https://www.reddit.com/r/AskReddit/comments/r2q1i2/which_song_is_in_your_opinion_100_perfect/)
 
 ### Websites
