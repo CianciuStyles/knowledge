@@ -86,6 +86,7 @@
 * [ProcDOT](https://www.procdot.com/index.htm)
 * [Process Hacker](https://processhacker.sourceforge.io/)
 * [radare](https://rada.re/n/)
+* [Resource Cracker](https://www.pelock.com/products/resource-cracker)
 * [Resource Hacker](https://www.angusj.com/resourcehacker/)
 * [x64dbg](https://x64dbg.com/)
 
