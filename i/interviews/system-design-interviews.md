@@ -16,6 +16,7 @@
 
 ### Articles
 
+* [40 System Design Interview Diagrams That Cover Every Core Concept](https://designgurus.substack.com/p/system-design-in-90-minutes-40-diagrams) - Arslan Ahmad
 * [A Senior Engineer's Guide to the System Design Interview](https://interviewing.io/guides/system-design-interview) - interviewing.io
 * [Algorithms you should know before you take system designs interview](https://blog.bytebytego.com/p/algorithms-you-should-know-before) - Alex Xu
 * [An Engineering Leader’s System Design Interview Template](https://docs.google.com/document/d/1ckl5roGhYkZAEBfaJHZT_-80upmhfzBZWAGmXvPJd3U/edit#heading=h.xg3o3psx1mah) - Kevin Conroy
