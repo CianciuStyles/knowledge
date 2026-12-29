@@ -42,6 +42,8 @@
 * [Goblin Tools](https://goblin.tools/) - Single-task tools for neurodivergent people with tasks they find overwhelming or difficult
 * [Instant ADHD Support](https://www.adhdhelp.app/en/)
 
-### YouTube channels
+### YouTube Channels
 
+* [ADHD Focus Club 💭](https://www.youtube.com/@adhd_focus_club)
+  * [2 Hour Pomodoro | 25 Minute Intervals | with BROWN NOISE for ADHD Focus🎧](https://www.youtube.com/watch?v=UXQQ25sIU4g)
 * [How to ADHD](https://www.youtube.com/c/HowtoADHD/videos)
