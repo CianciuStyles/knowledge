@@ -652,3 +652,7 @@
 
 * [PiG's Protoss Bronze to GM Series](https://www.youtube.com/playlist?list=PLOrKQEirgvjBJrKM31yhwA8v54pcBuXsx) - StarCraft II
 
+### YouTube Videos
+
+* [The ENTIRE Story of Final Fantasy VII Explained](https://www.youtube.com/watch?v=kSdssggOhbg) - pixel dood
+
