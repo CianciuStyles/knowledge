@@ -209,6 +209,7 @@
 * [ANY.RUN](https://any.run/) - Interactive Online Malware Sandbox
 * [Blue Team Labs Online](https://blueteamlabs.online/)
 * [BreachLab](https://breachlab.org/)
+* [Codelivly](https://codelivly.com/) - Learn Cybersecurity by Doing
 * [Compiler Explorer](https://godbolt.org/)
 * [crt.sh](https://crt.sh/) - Certificate Search
 * [CSO Online](https://www.csoonline.com)
