@@ -583,6 +583,8 @@
 
 * [GameFAQs](https://gamefaqs.gamespot.com/)
 * [Gamepressure](https://www.gamepressure.com/)
+* [RPGClassics](https://rpgclassics.com/)
+  * [Castlevania: Symphony Of The Night](https://shrines.rpgclassics.com/psx/castlevsn/)
 
 ### Websites
 
