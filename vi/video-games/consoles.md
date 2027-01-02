@@ -65,13 +65,35 @@
 * Archive.org
   * [Nintendo 64 Full Regional Upload](https://archive.org/details/Nintendo64FullRegionalUploadByGhostware)
   * [Roms Nintendo 64 (EU)](https://archive.org/details/roms-nintendo-64-eu)
-* [gopher64](https://github.com/gopher64/gopher64) - Nintendo 64 Emulator
-* [Simple 64](https://simple64.github.io/) - Nintendo 64 Emulator
+* [N64 Squid](https://n64squid.com/)
 * [SummerCart64](https://summercart64.dev/)
+
+### Databases
+
+* [Micro-64](http://micro-64.com/index.shtml)
+
+### Emulators
+
+* [gopher64](https://github.com/gopher64/gopher64)
+* [Simple 64](https://simple64.github.io/)
+
+### Subreddits
+
+* [r/n64](https://www.reddit.com/r/n64/)
 
 ## Nintendo DS
 
 * [List of all DS homebrew](https://www.gamebrew.org/wiki/List_of_all_DS_homebrew)
+
+## Nintendo Entertainment System
+
+### Databases
+
+* [NesCartDB](https://nescartdb.com/)
+
+### Subreddits
+
+* [r/nes](https://www.reddit.com/r/nes)
 
 ## Nintendo Game Boy
 
@@ -90,6 +112,12 @@
 * [How to unlock the GameCube for $6 with the SD2SP2 Pro](https://www.youtube.com/watch?v=ieIaLnxtvYI) - Coulter Peterson
 * [r/GameCube](https://www.reddit.com/r/Gamecube/)
 * [Swiss](https://github.com/emukidid/swiss-gc) - The swiss army knife of GameCube homebrew
+
+## Nintendo Super Nintendo Entertainment System
+
+### Databases
+
+* [Snes Central](http://snescentral.com/)
 
 ## Nintendo Switch
 
