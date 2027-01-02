@@ -33,6 +33,7 @@
 * [Tae Kim's Guide to Learning Japanese](https://guidetojapanese.org/learn/)
 * [TheMoeWay](https://learnjapanese.moe/)
 * [Tofugu](https://www.tofugu.com/)
+* [Wagotabi](https://www.wagotabi.com/)
 * [WaniKani](https://www.wanikani.com/)
 
 ### Books
@@ -49,7 +50,7 @@
   * [Volume 1](https://www.hoeplieditore.it/universita/articolo/corso-di-lingua-giapponese-silvana-de-maio/opera/0272)
   * [Volume 2](https://www.hoeplieditore.it/universita/articolo/corso-di-lingua-giapponese-silvana-de-maio/9788820336646/0272)
   * [Volume 3](https://www.hoeplieditore.it/universita/articolo/corso-di-lingua-giapponese-silvana-de-maio/9788820336653/0272)
-* [Grammatica giapponese](https://www.hoeplieditore.it/universita/articolo/grammatica-giapponese-matilde-mastrangelo/9788820367275/0889) - Matilde Mastrangelo, Naoko Ozawa, Mariko Saito (Autore)
+* [Grammatica giapponese](https://www.hoeplieditore.it/universita/articolo/grammatica-giapponese-matilde-mastrangelo/9788820367275/0889) - Matilde Mastrangelo, Naoko Ozawa, Mariko Saito
 
 #### Japanese
 
@@ -61,11 +62,21 @@
     * [Traduzione e Note grammaticali - Italiano](https://www.amazon.it/gp/product/4883196976)
     * [Translation & Grammar Notes - English](https://www.amazon.co.uk/gp/product/488319664X)
 
+### Classes
+
+* [Dear Asia](https://dearasia.co.uk/japanese-lessons-london/) - London & Online
+* [King's College](https://www.kcl.ac.uk/language-centre/evening-classes/language?s=japanese) - London&#x20;
+* [NihongoSchool](https://www.nihongoschool.co.uk/) - London & Online
+
 ### Subreddits
 
 * [r/LearnJapanese](https://www.reddit.com/r/LearnJapanese/)
   * [My list of comprehensible Japanese channels](https://www.reddit.com/r/LearnJapanese/comments/18wf1w2/my_list_of_comprehensible_japanese_channels/)
   * [The /r/LearnJapanese Wiki](https://www.reddit.com/r/LearnJapanese/wiki/index)
+
+### Teachers
+
+* [Ryuichi](https://www.italki.com/en/i/reft/AGaeBGC/H00Hfb/japanese)
 
 ### Websites
 
